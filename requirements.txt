@@ -1,0 +1,27 @@
+# المخ + الأدوات (بيشتغل مع Gemini / OpenAI / Claude / Ollama بنفس الكود)
+pydantic-ai-slim[google,openai,anthropic]==2.54.0
+# القناة: بوت تليجرام
+python-telegram-bot==22.8
+# المجدول + مخزن الجوبات في SQLite
+APScheduler==3.11.0
+SQLAlchemy==2.0.59
+# أساسيات
+python-dotenv==1.2.4
+httpx==0.28.1
+# بيانات المناطق الزمنية (ويندوز ماعندهوش قاعدة بيانات توقيت جاهزة)
+tzdata==2025.2
+# جوجل: جيميل + كالندر + درايف
+google-api-python-client==2.187.0
+google-auth-oauthlib==1.2.2
+# الردود الصوتية (محرك edge، من غير مفتاح)
+edge-tts==7.2.3
+# الصور: تعديل محلي + كتابة نص على الصورة
+Pillow==12.3.0
+# عشان العربي يطلع متوصل صح على الصور والفيديوهات
+arabic-reshaper==3.1.0
+python-bidi==0.6.12
+# الاختبارات
+pytest==9.2.0
+tiktoken==0.14.0
+# قراءة توكنز DESIGN.md (YAML)
+PyYAML==6.0.4

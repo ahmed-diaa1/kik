@@ -1,0 +1,10 @@
+# استرجاع هجين للذاكرة: FTS5 (من sqlite القياسي) + embeddings.
+# اختياري: من غيره الذاكرة بتشتغل بالكلمات + المرادفات (شغالة، بس أضعف في الفهم).
+#
+#   pip install -r requirements-embeddings.txt
+#
+# الحجم: fastembed + onnxruntime حوالي 120 ميجا، والموديل multilingual-e5-small
+# حوالي 235 ميجا (fp16) أو ~120 ميجا (int8). كله بيشتغل على CPU.
+fastembed==0.7.4
+# متجهات في SQLite (اختياري). النسخة مقفولة عشان صيغة الملف ماتتغيرش من تحتنا.
+sqlite-vec==0.1.6

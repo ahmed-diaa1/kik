@@ -1,0 +1,4 @@
+# صوت محلي: Piper للتوليد + sherpa-onnx للأدوات الصوتية
+piper-tts
+sherpa-onnx
+huggingface_hub

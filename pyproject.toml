@@ -1,0 +1,11 @@
+[project]
+name = "kik"
+version = "1.0.0"
+description = "Personal agent: Telegram bot + Pydantic AI + SQLite scheduler + markdown memory"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-q"
+filterwarnings = ["ignore::DeprecationWarning"]

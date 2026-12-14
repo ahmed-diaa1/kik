@@ -1,0 +1,5 @@
+# مستندات: PDF بمتصفح Chromium + Word/PPTX/Excel
+playwright
+python-docx
+python-pptx
+openpyxl

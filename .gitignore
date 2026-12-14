@@ -1,0 +1,29 @@
+# secrets - never commit
+.env
+.env.*
+!.env.example
+
+# runtime data: memory notes, sqlite db, agent workspace, self-dev proposals
+data/
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# os / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
